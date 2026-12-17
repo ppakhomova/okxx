@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Фітнес — рухайся із задоволенням</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f5f7f4;color:#1c2b24;line-height:1.6}
+header{min-height:540px;padding:28px 8%;color:#fff;background:linear-gradient(90deg,rgba(12,34,27,.91),rgba(12,34,27,.35)),url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1800&q=85') center/cover}
+nav{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.logo{font-weight:900;letter-spacing:2px;font-size:19px}
+nav a{color:#fff;text-decoration:none;margin-left:20px;font-size:14px}
+nav a:hover{color:#c9ef83}
+.hero{max-width:700px;padding:95px 0}
+.eyebrow{color:#c9ef83;text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:bold}
+h1{font-size:clamp(44px,7vw,78px);line-height:1.03;margin:16px 0}
+.hero p{font-size:18px;max-width:590px;color:#e5ece7}
+.button{display:inline-block;margin-top:18px;padding:13px 23px;border-radius:28px;background:#c9ef83;color:#1c2b24;text-decoration:none;font-weight:bold}
+main{max-width:1120px;margin:auto;padding:65px 22px}
+.intro{text-align:center;max-width:740px;margin:0 auto 38px}
+h2{font-size:34px;margin:8px 0}
+.muted{color:#66756c}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:22px}
+.card{background:#fff;border-radius:17px;overflow:hidden;box-shadow:0 7px 24px rgba(28,43,36,.08)}
+.card img{width:100%;height:195px;object-fit:cover;display:block}
+.card-content{padding:19px}
+.tag{font-size:11px;color:#548522;text-transform:uppercase;letter-spacing:1.5px;font-weight:bold}
+h3{font-size:22px;margin:6px 0}
+.card p{font-size:14px;color:#66756c;margin:0}
+.panel{margin-top:45px;padding:30px;border-radius:18px;background:#e7f0df}
+.panel p,.panel li{color:#46564a}
+.panel ul{padding-left:22px}
+.tip{margin-top:18px;padding:16px 18px;background:#fff;border-left:4px solid #8bb94d;border-radius:8px;color:#46564a}
+footer{text-align:center;padding:25px;background:#1c2b24;color:#e5eee8;font-size:13px}
+@media(max-width:620px){header{padding:22px 6%}nav{align-items:flex-start;flex-direction:column}nav a{margin:0 14px 0 0}.hero{padding:65px 0}main{padding:50px 17px}}
+</style>
+</head>
+<body>
+<header id="top">
+<nav><div class="logo">FITNESS • ACTIVE LIFE</div><div><a href="#directions">Напрями</a><a href="#benefits">Користь</a></div></nav>
+<section class="hero"><div class="eyebrow">Активність у своєму ритмі</div>
+<h1>Фітнес —<br>рухайся із задоволенням</h1>
+<p>Фітнес — це різноманітні види фізичної активності, які допомагають підтримувати здоров'я, розвивати рухові навички та покращувати самопочуття.</p>
+<a class="button" href="#directions">Дізнатися більше</a></section>
+</header>
+<main>
+<section class="intro" id="directions"><div class="eyebrow">Обирай те, що подобається</div><h2>Основні напрями фітнесу</h2>
+<p class="muted">Фітнес може бути різним. Можна обрати спокійні заняття, тренування з музикою або вправи з власною вагою.</p></section>
+<section class="cards">
+<article class="card"><img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=80" alt="Заняття йогою"><div class="card-content"><div class="tag">Гнучкість і баланс</div><h3>Йога</h3><p>Поєднує плавні рухи, дихання та зосередженість. Допомагає розвивати гнучкість і рівновагу.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=80" alt="Тренування у фітнес-залі"><div class="card-content"><div class="tag">Силові вправи</div><h3>Силове тренування</h3><p>Вправи з власною вагою або спеціальним обладнанням для розвитку сили та контролю рухів.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1549476464-37392f717541?auto=format&fit=crop&w=900&q=80" alt="Групове фітнес-заняття"><div class="card-content"><div class="tag">Рух під музику</div><h3>Аеробіка</h3><p>Ритмічні вправи під музику, які тренують витривалість і дарують позитивні емоції.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=900&q=80" alt="Біг на відкритому повітрі"><div class="card-content"><div class="tag">Кардіо</div><h3>Кардіотренування</h3><p>Ходьба, біг, велосипед та інші активності, що підтримують роботу серця й дихальної системи.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1599447421416-3414500d18a5?auto=format&fit=crop&w=900&q=80" alt="Розтяжка на килимку"><div class="card-content"><div class="tag">Рухливість</div><h3>Стретчинг</h3><p>Комплекс вправ на м'яке розтягування, що допомагає підтримувати рухливість суглобів.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1517838277536-fc4b7b5a3e9b?auto=format&fit=crop&w=900&q=80" alt="Функціональне тренування"><div class="card-content"><div class="tag">Координація</div><h3>Функціональний фітнес</h3><p>Різні рухи та вправи, що розвивають координацію, рівновагу й навички для повсякденної активності.</p></div></article>
+</section>
+<section class="panel" id="benefits"><div class="eyebrow">Активний спосіб життя</div><h2>Чим корисний фітнес?</h2>
+<ul><li>Підтримує здоров'я серця та дихальної системи.</li><li>Допомагає розвивати силу, витривалість і координацію.</li><li>Може покращувати настрій і якість сну.</li><li>Допомагає сформувати звичку регулярно рухатися.</li></ul>
+<div class="tip"><strong>Пам'ятай:</strong> обирай комфортний для себе рівень навантаження, починай поступово, роби перерви та дотримуйся правильної техніки. Якщо є сумніви щодо вправ, звернися до тренера або фахівця.</div>
+</section>
+</main>
+<footer>Навчальний проєкт з інформатики • «Фітнес — рухайся із задоволенням»</footer>
+</body></html>
